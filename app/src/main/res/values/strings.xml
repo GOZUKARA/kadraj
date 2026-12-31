@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Kadraj</string>
+    <string name="permission">Çekim için kamera izni gerekli</string>
+    <string name="allow">İzin ver</string>
+    <string name="shoot">Çek</string>
+    <string name="saved">Fotoğraf kaydedildi</string>
+    <string name="failed">Fotoğraf kaydedilemedi</string>
+    <string name="adjust">Ayarlar</string>
+    <string name="reset">Öneriye dön</string>
+    <string name="exposure">Pozlama</string>
+    <string name="saturation">Doygunluk</string>
+    <string name="contrast">Kontrast</string>
+    <string name="warmth">Sıcaklık</string>
+    <string name="grain">Gren</string>
+    <string name="vignette">Vinyet</string>
+</resources>
